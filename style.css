@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+}
+
+.navbar {
+  width: 100%;
+  background: #fff;
+  padding: 10px 20px;
+  display: block;
+  font-size: 30px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.navbar .nav-btn {
+  margin-left: 10px;
+  text-decoration: none;
+  color: #0095f6;
+  font-weight: bold;
+}
+
+.stories {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px 0;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.story {
+  margin: 0 10px;
+  text-align: center;
+}
+
+.story img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #ff8501;
+}
+
+.posts, .posts-grid {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.post {
+  background: #fff;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.post img, .post video {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.post .carousel-btn {
+  cursor: pointer;
+  font-size: 20px;
+  background: none;
+  border: none;
+  position: absolute;
+  top: 40%;
+  color: white;
+  font-weight: bold;
+  z-index: 5;
+}
+
+.carousel-left { left: 5px; }
+.carousel-right { right: 5px; }
+
+.post .actions {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.post .like-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.post .edit-btn, .post .delete-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #0095f6;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.like-count {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.comment-section {
+  margin-top: 10px;
+}
+
+.comment-section input {
+  width: 100%;
+  padding: 5px;
+  font-size: 14px;
+}
+
+.comment-list p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+.profile-header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.posts-grid img, .posts-grid video {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.upload-form {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.upload-form textarea {
+  width: 100%;
+  padding: 10px;
+  resize: none;
+}
+
+.upload-form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #0095f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
